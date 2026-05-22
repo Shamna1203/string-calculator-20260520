@@ -27,4 +27,8 @@ it('should return the sum of four numbers', function() {
     expect(calculator.add('1,5,27,45')).toEqual(78);
 });
 
+it('should return the sum of five numbers', function() {
+    expect(calculator.add('1,10,100,1000,10000')).toEqual(11111);
+});
+
 });
