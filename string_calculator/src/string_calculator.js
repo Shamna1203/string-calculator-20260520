@@ -9,8 +9,3 @@ StringCalculator.prototype.add = function(string_numbers) {
     }
     return sum;
 };
-
-
-/*link zu github
-https://github.com/Shamna1203/string-calculator-20260520
-*/
